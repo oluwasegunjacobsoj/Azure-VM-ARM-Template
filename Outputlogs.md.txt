@@ -1,0 +1,245 @@
+Resoure groups > rg-iac-vm-eastus
+Advisor(1 of 1): Enable Trusted Launch foundational excellence, and modern security for Existing Generation 2 VM(s) ->
+
+Essentials
+Resource group(move) : rg-iac-vm-eastus
+Status : Running
+Location : East US
+Subscription (move) : Azure subscription 1
+Subscription ID : 86545d3b-ebad-4643-b138-4e8c09046e75
+Operating system: Linux (ubuntu 24.04)
+Size: Standard B2pts v2 (2 vcpus, 1 GiB memory)
+Primary NIC public IP : 20.85.211.6 1 associated public IPs
+Virtual network/subnet: learn-iac-vnet/default
+DNS name: Not configured
+Health state: -
+Time created : 6/25/2026, 10:48 PM UTC
+
+Properties
+Virtual machine
+Computer name - learn-iac-vm
+Operating system - Linux(ubuntu 24.04)
+VM generation - V2
+VM architecture - Arm64
+Agent status - Ready
+Agent version - 2.15.2.1
+Hibernation - Disabled
+Host group -
+Host -
+Proximity placement group -
+Colocation status - N/A
+Capacity reservation group -
+Disk controller type - SCSI
+
+Azure Spot
+Azure Spot -
+Azure Spot eviction policy -
+
+Availability + scaling
+Availability zone (edit) -
+Extended zone -
+Availability set -
+Scale Set (attach) -
+
+Security
+Security type - Standard
+
+Health monitoring
+Health monitoring - Not enabled
+
+Extensions + applications
+Extensions - -
+Applications - -
+
+Networking
+Public IP address - 20.85.211.6 (Network interface learn-iac-nic) 1 associated public IPs
+Public IP address (IPv6) - -
+Private IP address 10.0.1.4
+Private IP address (IPv6) - -
+Virtual network/subnet - learn-iac-vnet/default
+DNS name - Configure
+
+Size
+Size - Standard B2pts v2
+vCPUs - 2
+RAM - 1 GiB
+Threads per core - 1
+
+Source image details
+Source image publisher - Canonical
+Source image offer - ubuntu-24_04-lts
+Source image plan - server-arm64
+
+Disk
+OS disk - learn-iac-vm_disk1_2c3451c37b647b647038229e24696970c91
+Encryption at host - Disabled
+Azure disk encryption - Not enabled
+Ephemeral OS disk - N/A
+Data disks - 0
+
+Auto-shutdown
+Auto-shutdown - Not enabled
+Scheduled shutdown - -
+
+
+Monitoring
+
+Try the new Monitor experience. Explore enhanced monitoring views with the same data and more insights. Open Monitor
+
+Upgrade your Virtual Machine monitoring with VM Insights.
+Show data for : Last 24 hours
+
+Health events
+5 events
+
+Azure outages
+No issues
+
+Network troubleshooting
+[Run all tests]
+Checks for common network security rules at RDP, HTTP, HTTPS.
+For more network diagnostic tools, visit Network Watcher
+
+
+Alerts (0)
+
+Insights
+Install Performance Diagnostics
+Quickly diagnose performance and resource usage issues with on-demand diagnostic insights and data. Data is stored in my storage account. Learn more -> Install
+
+Performance and utilization
+Platform metrics - See all Metrics
+
+VM Availability (Preview)
+VM Availability Metric (Min), learn-iac-vm | 1
+
+CPU (average)
+Percentage CPU (Avg), learn-iac-vm | 0.2981%
+
+Disk bytes (total)
+Disk Read Bytes (Sum), learn-iac-vm | 33.92MiB
+Disk Write Bytes (Sum), learn-iac-vm | 150.91 MiB
+
+Network (total)
+Network In Total (Sum), learn-iac-vm | 12.15MiB
+Network Out Total (Sum), learn-iac-vm | 12.81MiB
+
+Disk Operations/sec (average)
+Disk Read Operations/Sec (Avg), learn-iac...| 0.59/s
+Disk Write Operations/Sec (Avg), learn-iac...|3.22/s
+
+Guest OS metrics Configure VM Insights
+Available Memory Bytes
+For Available Memory Bytes, please configure VM insights
+Configure VM Insights
+
+Max logical disk used
+For Max logical disk used, please configure VM insights
+Configure VM Insights
+
+Additional Azure Monitor tools
+
+Get started with Log Analytics
+Leverage the value of the data in Azure Monitoring Logs and perform complex operations with minimal code.
+
+Configure Connection Monitor
+Configure and track connection reachability, latency, and network topology changes.
+
+
+Capabilities(7)
+Azure Policy
+Apply safeguards and business rules to my virtual machine
+Not configured
+
+Microsoft Defender for Cloud
+Continuously monitor your VM for potential security vulnerabilities
+
+Backup
+Simple and reliable server backup to the cloud
+Not configured
+
+Disaster recovery
+Replicate your virtual machine to another Azure region
+Not configured
+
+Updates
+Customize guest and host updates for your virtual machine.
+
+Auto-shutdown
+Schedule a time to shutdown your virtual machine
+Not configured
+
+Insights
+Enable logs and detailed monitoring capabilities
+Not configured
+
+
+Recommendations(1)
+Advisor recommendations
+Azure Advisor provides personalized recommendations to reduce costs, increase security, optimize performance and reliability and achieve operational excellence.
+
+All
+1
+
+Cost -
+
+Security -
+
+Reliability -
+
+Performance -
+
+Operational Excellence - 1
+
+Impact - High
+
+Recommendation - Enable Trusted Launch foundational excellence, and modern security for Existing Gen...
+
+Category - Operational Excellence
+
+Impacted resources
+1 Virtual machine
+
+Last update
+6/26/2026, 1:07:57 AM
+
+
+
+Tutorials
+
+Free training from Microsoft
+Keep your virtual machines updated
+6 units . 35 min
+Deploy the Azure Update Management solution to update virtual machines in my cloud environment - Start
+
+Build and run a web application with the MEAN stack on an Azure Linux VM
+7 units . 42 min
+Learn how to set up a MEAN-based web application on a new Azure Linux virtual machine. - Start
+
+Build a scalable application with virtual machine scale sets
+8 units . 57min
+
+Enable your application to automatically adjust to changes in load while minimizing costs with virtual machine scale sets - Start
+
+Configure network for your virtual machines
+8 units . 1 hr 34 min
+
+Learn how to configure networking in a secure way for your Azure virtual machines. - Start
+
+
+Monitor the health of your Azure virtual machine by collecting and analyzing diagnostic data
+9 units . 43 min
+Evaluate monitoring options for an Azure virtual machine (VM). Enable diagnostics to get data about my VM. - Start
+
+Monitor performance of virtual machines by using Azure Monitor VM insights
+6 units. 48 min
+
+Evaluate Azure Monitor VM insights for a curated experience to monitor performance and drill-down to guest OS logs stored in Azure Monitor logs. - Start
+
+Video tutorials
+How to troubleshoot common virtual machine issues - https://www.youtube-nocookie.com/channel/UC0m-80FnNY2Qb7obvTL_2fA
+
+
+How to manage virtual machine connectivity with Azure Portal - https://www.youtube.com/watch?v=jCx4rxdWkTM
+
+Make the most of Azure Advisor - https://www.youtube.com/watch?v=ANz3cCiFsJw
